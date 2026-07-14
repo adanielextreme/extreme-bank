@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+  <title>Extreme Bank — Home</title>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="banks.html">
+      <svg class="logo-icon mr-2" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <circle cx="40" cy="40" r="36" fill="#000" />
+        <path fill="#fff" d="M24 30 L40 18 L56 30 L50 42 L40 34 L30 42 Z" />
+      </svg>
+      <span class="font-weight-bold text-dark">Extreme Bank</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ml-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="banks.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="personal.html">Personal</a></li>
+        <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+        <li class="nav-item"><a class="nav-link" href="accounts.html">Accounts</a></li>
+        <li class="nav-item"><a class="nav-link" href="loans.html">Loans</a></li>
+        <li class="nav-item"><a class="nav-link" href="cards.html">Cards</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">Help</a></li>
+        <li class="nav-item"><a class="nav-link" href="second.html">About</a></li>
+        <li class="nav-item ml-lg-3"><button id="loginBtn" class="btn btn-outline-light btn-sm">Log in</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero bg-white text-center">
+  <div class="container py-5">
+    <p class="text-uppercase text-danger small font-weight-bold mb-2">Modern banking for people and business</p>
+    <h1 class="mb-3">Extreme Bank — Clear. Fast. Secure.</h1>
+    <p class="lead text-muted mx-auto" style="max-width:800px;">Open an account, manage payments, access business tools and get support — all in one place. We focus on a clean digital experience and strong protection.</p>
+    <div class="mt-4">
+      <a href="accounts.html" class="btn btn-danger btn-cta mr-2">Open an account</a>
+      <a href="personal.html" class="btn btn-outline-secondary">Explore personal banking</a>
+    </div>
+  </div>
+</header>
+
+<main class="container py-5">
+  <section class="row mb-4">
+    <div class="col-md-3 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h5>Personal</h5>
+        <p>Accounts, savings and cards designed for everyday use.</p>
+        <a href="personal.html" class="btn btn-sm btn-danger mt-2">Explore Personal</a>
+      </div>
+    </div>
+    <div class="col-md-3 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h5>Business</h5>
+        <p>Payment tools and accounts for companies and merchants.</p>
+        <a href="business.html" class="btn btn-sm btn-danger mt-2">Business tools</a>
+      </div>
+    </div>
+    <div class="col-md-3 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h5>Loans</h5>
+        <p>Personal and mortgage loans with simple, clear terms.</p>
+        <a href="loans.html" class="btn btn-sm btn-danger mt-2">See loans</a>
+      </div>
+    </div>
+    <div class="col-md-3 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h5>FAQ & Support</h5>
+        <p>Find answers or contact our support team for help.</p>
+        <a href="contact.html" class="btn btn-sm btn-danger mt-2">Contact support</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Tabs -->
+  <section class="mb-5">
+    <div class="container">
+      <ul class="nav nav-tabs mb-3" role="tablist" id="productTabs">
+        <li class="nav-item"><a class="nav-link active" data-tab="accounts" href="#">Accounts</a></li>
+        <li class="nav-item"><a class="nav-link" data-tab="personal" href="#">Personal</a></li>
+        <li class="nav-item"><a class="nav-link" data-tab="cards" href="#">Cards</a></li>
+        <li class="nav-item"><a class="nav-link" data-tab="business" href="#">Business</a></li>
+        <li class="nav-item"><a class="nav-link" data-tab="faq" href="#">FAQ</a></li>
+      </ul>
+
+      <div class="tab-content p-3" id="productTabPanes">
+        <div class="tab-pane active" data-pane="accounts">
+          <h5>Accounts</h5>
+          <ul>
+            <li>Current account — day-to-day banking with instant payments</li>
+            <li>Savings account — competitive rates and easy transfers</li>
+            <li>Business accounts — multi-user access and invoicing</li>
+          </ul>
+          <p class="small text-muted">Ready to open? Use our quick application on the Accounts page.</p>
+          <a href="accounts.html" class="btn btn-sm btn-danger">Open an account</a>
+        </div>
+        <div class="tab-pane" data-pane="personal" style="display:none;">
+          <h5>Personal banking</h5>
+          <p class="text-muted">Everyday accounts, savings plans, and debit/credit cards built for individuals.</p>
+          <ul>
+            <li>Mobile app with instant notifications</li>
+            <li>Round-up savings and automated transfers</li>
+            <li>24/7 support for lost/stolen cards</li>
+          </ul>
+          <a href="personal.html" class="btn btn-sm btn-danger">Explore personal</a>
+        </div>
+        <div class="tab-pane" data-pane="cards" style="display:none;">
+          <h5>Cards</h5>
+          <p class="text-muted">Contactless debit and credit options with built-in fraud protection and spending insights.</p>
+          <ul>
+            <li>Contactless debit card — no monthly fees</li>
+            <li>Credit options — clear rates and flexible repayment</li>
+            <li>Card controls — freeze/unfreeze in the app</li>
+          </ul>
+          <a href="cards.html" class="btn btn-sm btn-danger">See cards</a>
+        </div>
+        <div class="tab-pane" data-pane="business" style="display:none;">
+          <h5>Business</h5>
+          <p class="text-muted">Accounts and tools to manage payments, payroll, and cashflow for small businesses.</p>
+          <ul>
+            <li>Payment processing and invoices</li>
+            <li>Multi-user access and permissions</li>
+            <li>Integration with accounting software</li>
+          </ul>
+          <a href="business.html" class="btn btn-sm btn-danger">Business tools</a>
+        </div>
+        <div class="tab-pane" data-pane="faq" style="display:none;">
+          <h5>Help & FAQ</h5>
+          <p class="text-muted">Find quick answers and guidance on common topics.</p>
+          <ul>
+            <li>How to open an account</li>
+            <li>Payments & transfers</li>
+            <li>Security & fraud protection</li>
+          </ul>
+          <p class="small text-muted">Still need help? Contact our support team.</p>
+          <a href="faq.html" class="btn btn-sm btn-danger">Open help</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="row mb-4">
+    <div class="col-md-6 mb-3">
+      <div class="feature-card p-4 h-100">
+        <h4>What is banking?</h4>
+        <p class="text-muted">Banking means keeping your money safe, using accounts to pay bills, and accessing services like cards, transfers, and support online.</p>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="feature-card p-4 h-100">
+        <h4>What is business sales?</h4>
+        <p class="text-muted">Business sales are about selling products or services to customers, helping companies grow by offering smart financial solutions and payment tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container text-center mb-5">
+    <div class="bank-illustration mx-auto" style="max-width:320px;">
+      <svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+        <rect x="12" y="38" width="96" height="50" rx="8" ry="8" fill="#c62828" />
+        <rect x="26" y="52" width="18" height="28" fill="#fff" />
+        <rect x="48" y="44" width="18" height="36" fill="#fff" />
+        <rect x="70" y="52" width="18" height="28" fill="#fff" />
+        <rect x="92" y="46" width="10" height="20" fill="#fff" />
+        <path d="M20 38 L20 24 C20 18 26 12 34 12 H86 C94 12 100 18 100 24 V38 Z" fill="#c62828" />
+        <path d="M50 12 L70 12 L60 2 Z" fill="#c62828" />
+        <rect x="50" y="22" width="20" height="4" fill="#fff" />
+      </svg>
+    </div>
+  </section>
+
+  <section class="row mb-5">
+    <div class="col-md-4 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h6>Mortgage calculator</h6>
+        <p class="small text-muted">Estimate monthly payments.</p>
+        <a href="loans.html" class="stretched-link">Calculate</a>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h6>Business account</h6>
+        <p class="small text-muted">Get tools for your company.</p>
+        <a href="business.html" class="stretched-link">Learn more</a>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="feature-card p-4 h-100 text-center">
+        <h6>Support & help</h6>
+        <p class="small text-muted">Contact our team 24/7.</p>
+        <a href="contact.html" class="stretched-link">Contact</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Login modal -->
+<div id="loginModal" class="modal" aria-hidden="true" style="display:none;">
+  <div class="modal-dialog modal-sm modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Customer Login</h5>
+        <button type="button" class="close" aria-label="Close" id="loginClose">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="user">Username</label>
+            <input id="user" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="pass">Password</label>
+            <input id="pass" type="password" class="form-control" />
+          </div>
+          <div class="text-right">
+            <button class="btn btn-danger">Log in</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-light py-4">
+  <div class="container d-flex justify-content-between align-items-center small">
+    <div>© 2026 Extreme Bank</div>
+    <div>
+      <a href="privacy.html" class="mr-3">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

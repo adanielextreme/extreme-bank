@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Accounts — Extreme Bank</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="banks.html">
+      <svg class="logo-icon mr-2" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="36" fill="#000" /><path fill="#fff" d="M24 30 L40 18 L56 30 L50 42 L40 34 L30 42 Z" />
+      </svg>
+      <span class="font-weight-bold text-dark">Extreme Bank</span>
+    </a>
+  </div>
+</nav>
+<main class="container py-5">
+  <h1>Accounts</h1>
+  <p>Choose the right account for you: Current, Savings, Business accounts, and more.</p>
+  <div class="row">
+    <div class="col-md-6">
+      <ul>
+        <li>Everyday Current Account — contactless card, online banking</li>
+        <li>Easy Saver — competitive rates, instant transfers</li>
+        <li>Business Starter — multi-user access, invoicing</li>
+      </ul>
+    </div>
+    <div class="col-md-6">
+      <div class="feature-card p-4">
+        <h5>Open an account</h5>
+        <p class="small text-muted">Apply online and we'll contact you to complete verification.</p>
+        <form id="accountForm">
+          <div id="accountMsg" class="mb-2 small text-danger"></div>
+          <div class="form-group"><label for="appName">Full name</label><input id="appName" class="form-control" /></div>
+          <div class="form-group"><label for="appEmail">Email</label><input id="appEmail" type="email" class="form-control" /></div>
+          <div class="form-group"><label for="appPhone">Phone</label><input id="appPhone" class="form-control" /></div>
+          <div class="form-group"><label for="appType">Account type</label>
+            <select id="appType" class="form-control">
+              <option value="current">Current</option>
+              <option value="savings">Savings</option>
+              <option value="business">Business</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="appDeposit">Initial deposit (optional)</label><input id="appDeposit" type="number" class="form-control" /></div>
+          <div class="text-right"><button class="btn btn-danger">Submit application</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="bg-light py-4 text-center">© 2026 Extreme Bank</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

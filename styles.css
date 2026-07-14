@@ -1,0 +1,204 @@
+body {
+  background: #f4f6f8;
+  color: #1f2937;
+}
+.navbar {
+  background-color: #c62828 !important;
+}
+.navbar-brand {
+  color: #000 !important;
+  text-align: left;
+}
+.navbar-brand .logo-icon {
+  width: 40px;
+  height: 40px;
+}
+.navbar-brand span {
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+}
+.navbar-brand:hover {
+  text-decoration: none;
+  color: #000 !important;
+}
+.hero {
+  border: 1px solid #e8ecf0;
+}
+.feature-card {
+  background: #ffffff;
+  border: 1px solid #e8ecf0;
+  border-radius: 1rem;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.06);
+}
+.btn-outline-secondary {
+  border-color: #d1d5db;
+  color: #374151;
+}
+.btn-outline-secondary:hover {
+  background: #f8fafc;
+}
+@media (max-width: 576px) {
+  .hero {
+    padding: 2.5rem 1.5rem;
+  }
+}
+ h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  position: relative;
+  text-align: center;
+  bottom: 150vh;
+  color: #e8ecf0;
+ }
+ button {
+  background-color: #c62828;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  position: relative;
+  bottom: 150vh;
+}
+.feature-card h4 {
+  margin-bottom: 1rem;
+
+}
+.feature-card p {
+  margin-bottom: 0;
+
+}
+
+p{
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ff0000;
+}
+footer {
+  background-color: #c62828;
+  color: #ff0000;
+  padding: 1rem 0;
+  text-align: center;
+}
+body {
+  background: radial-gradient(circle 200px at 10% 20%, rgba(198, 40, 40, 0.08), transparent 30%), radial-gradient(circle 150px at 90% 80%, rgba(198, 40, 40, 0.06), transparent 25%), #f8f9fa;
+}
+.feature-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.3s ease;
+}
+.feature-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+.feature-card h5 {
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+.feature-card p {
+  color: #6b7280;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* Black & red theme overrides */
+:root{
+  --ext-red: #c62828;
+  --bg-dark: #0b0b0b;
+  --panel: #0f1720;
+  --muted: #9ca3af;
+  --text: #e6edf3;
+}
+body {
+  background: var(--bg-dark) !important;
+  color: var(--text) !important;
+}
+.navbar {
+  background: var(--ext-red) !important;
+}
+.navbar-brand, .navbar .nav-link, .navbar .btn {
+  color: #fff !important;
+}
+.navbar-brand .logo-icon circle { fill: #fff !important; }
+.navbar-brand .logo-icon path { fill: var(--ext-red) !important; }
+.logo-icon { filter: none; }
+
+/* Cards and panels */
+.feature-card {
+  background: var(--panel) !important;
+  border-color: rgba(255,255,255,0.04) !important;
+  box-shadow: none !important;
+}
+.feature-card h5, .feature-card h4 { color: #fff !important; }
+.feature-card p, .lead, p, .text-muted, .small { color: var(--muted) !important; }
+
+/* Buttons / links */
+.btn-cta, .btn-danger { background: var(--ext-red) !important; border-color: var(--ext-red) !important; color: #fff !important; }
+.btn-outline-secondary { border-color: rgba(255,255,255,0.06) !important; color: var(--text) !important; }
+a { color: var(--ext-red); }
+.stretched-link { color: var(--ext-red) !important; }
+
+/* Modal */
+.modal { background: rgba(0,0,0,0.55); }
+.modal-content { background: var(--bg-dark); color: var(--text); border: none; }
+
+/* Footer */
+footer { background: #000 !important; color: #fff !important; }
+footer a { color: var(--ext-red) !important; }
+
+/* Fix layout overrides from earlier rules */
+h1 { position: static !important; bottom: auto !important; color: #fff !important; }
+button { position: static !important; bottom: auto !important; }
+
+@media (max-width: 768px) {
+  .navbar-brand span { font-size: .95rem; }
+}
+
+
+/* Force homepage to full black background and high-contrast text */
+body {
+  background: #000 !important;
+  color: #fff !important;
+}
+.hero.bg-white {
+  background: #000 !important;
+  border: none !important;
+}
+main, section, .container {
+  background: transparent !important;
+}
+img {
+  display: block;
+  width: 100%;
+  background: #000;
+}
+.feature-card {
+  background: #071017 !important;
+  border-color: rgba(255,255,255,0.04) !important;
+}
+.lead, .text-muted, p, .small { color: #bfc7cf !important; }
+h1, h4, h5, .navbar-brand, .nav-link { color: #fff !important; }
+
+
+/* Additional theme tweaks for Extreme Bank */
+.logo-icon { width:44px; height:44px; }
+.btn-cta { padding: .6rem 1.05rem; font-weight:600; }
+.hero { padding: 3.5rem 0; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.35); z-index: 1050; }
+.modal-dialog { max-width: 420px; margin: 1.75rem auto; }
+.modal-content { border-radius: .5rem; overflow: hidden; }
+.stretched-link { color: #c62828; font-weight:600; }
+
+/* Small responsive tweaks */
+@media (max-width: 768px) {
+  .navbar-brand span { font-size: .95rem; }
+  .hero { padding: 2.5rem 0; }
+}
+
+/* keep colors readable */
+footer { background: #111; color: #fff; }
